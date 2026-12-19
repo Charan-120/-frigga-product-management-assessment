@@ -1,0 +1,21 @@
+# Assessment submission ignore rules
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.class
+*.jar
+*.war
+*.zip
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.pyc
+# Nested case-study checkout is not part of the assessment
+/spring-petclinic/

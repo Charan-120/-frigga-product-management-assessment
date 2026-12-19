@@ -1,0 +1,5 @@
+flowchart LR
+A[Open unfamiliar repo] --> B[Check index coverage] --> C[Ask source-grounded question] --> D[Inspect cited code]
+D -->|Evidence sufficient| E[Follow onboarding task]
+D -->|Gap found| F[Broaden search or report gap]
+E --> G[Review impact preview] --> H[Run relevant tests] --> I[Implement change]

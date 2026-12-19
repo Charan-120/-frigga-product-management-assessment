@@ -1,0 +1,8 @@
+flowchart TD
+Q[Question] --> R[Retrieve evidence]
+R -->|Matches| A[Answer with source links]
+R -->|No matches| N[No evidence state]
+R -->|Index unavailable| X[Error and retry/search fallback]
+A --> C{Citation still resolves?}
+C -->|Yes| O[Open source range]
+C -->|No| S[Mark stale and search symbol]

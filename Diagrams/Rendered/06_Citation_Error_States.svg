@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="310">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#7ab8ff"/></marker></defs>
+<rect width="100%" height="100%" fill="#11151c"/>
+<rect x="30" y="35" width="245" height="62" rx="12" fill="#1d2a39" stroke="#7ab8ff" stroke-width="2"/>
+<text x="42" y="70" fill="#edf3fa" font-family="Segoe UI,Arial" font-size="16">Question</text>
+<rect x="320" y="35" width="245" height="62" rx="12" fill="#1d2a39" stroke="#7ab8ff" stroke-width="2"/>
+<text x="332" y="70" fill="#edf3fa" font-family="Segoe UI,Arial" font-size="16">Retrieve evidence</text>
+<rect x="610" y="35" width="245" height="62" rx="12" fill="#1d2a39" stroke="#7ab8ff" stroke-width="2"/>
+<text x="622" y="70" fill="#edf3fa" font-family="Segoe UI,Arial" font-size="16">Matches: answer with links</text>
+<rect x="900" y="35" width="245" height="62" rx="12" fill="#1d2a39" stroke="#7ab8ff" stroke-width="2"/>
+<text x="912" y="70" fill="#edf3fa" font-family="Segoe UI,Arial" font-size="16">No matches: empty state</text>
+<rect x="900" y="150" width="245" height="62" rx="12" fill="#1d2a39" stroke="#7ab8ff" stroke-width="2"/>
+<text x="912" y="185" fill="#edf3fa" font-family="Segoe UI,Arial" font-size="16">Index unavailable: retry/search</text>
+<rect x="610" y="150" width="245" height="62" rx="12" fill="#1d2a39" stroke="#7ab8ff" stroke-width="2"/>
+<text x="622" y="185" fill="#edf3fa" font-family="Segoe UI,Arial" font-size="16">Citation resolves?</text>
+<rect x="320" y="150" width="245" height="62" rx="12" fill="#1d2a39" stroke="#7ab8ff" stroke-width="2"/>
+<text x="332" y="185" fill="#edf3fa" font-family="Segoe UI,Arial" font-size="16">Open source range</text>
+<rect x="30" y="150" width="245" height="62" rx="12" fill="#1d2a39" stroke="#7ab8ff" stroke-width="2"/>
+<text x="42" y="185" fill="#edf3fa" font-family="Segoe UI,Arial" font-size="16">Stale: symbol search</text>
+<path d="M275,66 L320,66" stroke="#7ab8ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M565,66 L610,66" stroke="#7ab8ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M565,66 L900,66" stroke="#7ab8ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M565,66 L900,181" stroke="#7ab8ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M855,66 L610,181" stroke="#7ab8ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M855,181 L320,181" stroke="#7ab8ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M855,181 L30,181" stroke="#7ab8ff" stroke-width="2" marker-end="url(#a)"/>
+</svg>

@@ -1,0 +1,18 @@
+sequenceDiagram
+ actor Dev as Developer
+ participant UI as Extension UI
+ participant IDX as Index
+ participant RET as Retriever
+ participant GEN as Answer service
+ participant VS as VS Code editor
+ Dev->>UI: Ask repository question
+ UI->>IDX: Read coverage and revision
+ IDX-->>UI: Supported scope and freshness
+ UI->>RET: Retrieve candidate symbols/files
+ RET-->>UI: Evidence locations and confidence
+ UI->>GEN: Generate answer with evidence
+ GEN-->>UI: Answer and citations
+ UI-->>Dev: Render answer and scope
+ Dev->>UI: Select citation
+ UI->>VS: Open URI and range
+ VS-->>Dev: Show source

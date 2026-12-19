@@ -1,0 +1,11 @@
+flowchart TB
+UI[VS Code extension UI] --> Orchestrator[Query orchestration]
+Orchestrator --> Index[Workspace index and metadata]
+Orchestrator --> Retrieval[Search and symbol retrieval]
+Retrieval --> Files[Workspace files]
+Retrieval --> Model[Configured answer generator]
+Model --> Answer[Answer plus evidence references]
+Answer --> UI
+Index --> Coverage[Coverage and freshness status]
+Coverage --> UI
+UI --> Editor[VS Code editor navigation]
